@@ -16,7 +16,7 @@ function buscar(){
 
                 //JQUERY 
 
-                var linkSite = `<a href="${pessoa.link}">Visite nossa Pokedex!</a>`;
+                var linkSite = `<a href="${pessoa.link}">Visite nossa Banda!</a>`;
                 document.getElementById('imagem').innerHTML = pessoa.imagem;
                 document.getElementById('nome').innerHTML = pessoa.nome;
                 document.getElementById('sobrenome').innerHTML = pessoa.sobrenome;
@@ -38,3 +38,4 @@ function buscar(){
     })
 
 }
+
